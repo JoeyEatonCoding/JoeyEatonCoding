@@ -1,8 +1,9 @@
-- 👀 I’m interested in coding, and using languages like SQL/Python for data
-- 🌱 I’m currently learning about Natural Language Processing
-- 📫 How to reach me: Send me an email jeaton10408@gmail.com
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I'm interested in math and currently taking Linear Algebra
+# Hi, I'm Joseph 👋
+
+- **What I do:** Pursuing a BS in Mathematics at the University of Cincinnati.
+- **Tech Stack:** Working with Python, Java, SQL, and R.
+- **Currently exploring:** Network infrastructure and systems security.
+- **Get in touch:** Reach out via email at jeaton10408@gmail.com or connect with me on LinkedIn.
 <!---
 JoeyEatonCoding/JoeyEatonCoding is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
