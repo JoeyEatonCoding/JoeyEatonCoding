@@ -1,8 +1,8 @@
 # Hi, I'm Joseph 👋
 
-- **What I do:** Pursuing a BS in Mathematics at the University of Cincinnati.
+- **What I do:** Pursuing a BS in Mathematics with IT minor at the University of Cincinnati.
 - **Tech Stack:** Working with Python, Java, SQL, and R.
-- **Currently exploring:** AI / Data Science.
+- **Currently exploring:** Abstract Linear Algebra.
 - **Get in touch:** Reach out via email at jeaton10408@gmail.com.
 <!---
 JoeyEatonCoding/JoeyEatonCoding is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
